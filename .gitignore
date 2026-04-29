@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.env
+data/raw/
+data/processed/
+models/
+*.pkl
+*.joblib
+.streamlit/
+.DS_Store
