@@ -1,0 +1,239 @@
+{
+  "event_sources": [
+    {
+      "id": 1,
+      "name": "FRED Economic Data",
+      "category": "economic_data",
+      "url": "https://fred.stlouisfed.org",
+      "feed_url": "https://fred.stlouisfed.org/releases/rss",
+      "description": "Federal Reserve Bank of St. Louis — the gold standard for US macro data series and release calendar.",
+      "tags": ["macro", "data", "calendar", "releases"]
+    },
+    {
+      "id": 2,
+      "name": "Bureau of Labor Statistics",
+      "category": "economic_data",
+      "url": "https://www.bls.gov",
+      "feed_url": "https://www.bls.gov/feed/bls_latest.rss",
+      "description": "CPI, PPI, NFP, unemployment — primary source for US labor and price data.",
+      "tags": ["inflation", "employment", "labor", "calendar"]
+    },
+    {
+      "id": 3,
+      "name": "Bureau of Economic Analysis",
+      "category": "economic_data",
+      "url": "https://www.bea.gov",
+      "feed_url": "https://www.bea.gov/rss/latest_release.xml",
+      "description": "GDP, PCE, personal income and outlays — authoritative US output and income data.",
+      "tags": ["gdp", "pce", "income", "calendar"]
+    },
+    {
+      "id": 4,
+      "name": "Investing.com Economic Calendar",
+      "category": "calendar",
+      "url": "https://www.investing.com/economic-calendar",
+      "feed_url": null,
+      "description": "Comprehensive global economic events calendar with impact ratings and consensus estimates.",
+      "tags": ["calendar", "global", "events", "consensus"]
+    },
+    {
+      "id": 5,
+      "name": "ForexFactory Calendar",
+      "category": "calendar",
+      "url": "https://www.forexfactory.com/calendar",
+      "feed_url": "https://cdn-nfs.forexfactory.com/ff_calendar_thisweek.xml",
+      "description": "Clean, trader-focused economic calendar with color-coded impact levels and historical actuals.",
+      "tags": ["calendar", "forex", "events", "high-impact"]
+    },
+    {
+      "id": 6,
+      "name": "Federal Reserve",
+      "category": "central_bank",
+      "url": "https://www.federalreserve.gov",
+      "feed_url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "description": "FOMC meeting dates, minutes, statements, speeches, and Beige Book releases.",
+      "tags": ["fomc", "fed", "rates", "policy", "speeches"]
+    },
+    {
+      "id": 7,
+      "name": "Bank for International Settlements",
+      "category": "central_bank",
+      "url": "https://www.bis.org",
+      "feed_url": "https://www.bis.org/doclist/bis_rss.xml",
+      "description": "BIS research, quarterly reviews, and global banking/financial stability reports.",
+      "tags": ["global", "banking", "stability", "research"]
+    },
+    {
+      "id": 8,
+      "name": "European Central Bank",
+      "category": "central_bank",
+      "url": "https://www.ecb.europa.eu",
+      "feed_url": "https://www.ecb.europa.eu/rss/press.html",
+      "description": "ECB monetary policy decisions, economic bulletins, and president press conferences.",
+      "tags": ["ecb", "europe", "rates", "policy"]
+    },
+    {
+      "id": 9,
+      "name": "IMF Blog",
+      "category": "central_bank",
+      "url": "https://www.imf.org/en/Blogs",
+      "feed_url": "https://www.imf.org/external/pubs/ft/rss/blog.xml",
+      "description": "IMF economists on global growth, debt sustainability, currency, and financial stability.",
+      "tags": ["imf", "global", "growth", "stability", "weo"]
+    },
+    {
+      "id": 10,
+      "name": "NY Fed Liberty Street Economics",
+      "category": "research",
+      "url": "https://libertystreeteconomics.newyorkfed.org",
+      "feed_url": "https://libertystreeteconomics.newyorkfed.org/feeds/posts/default",
+      "description": "Rigorous applied research from NY Fed economists — credit, housing, inflation, labor.",
+      "tags": ["research", "fed", "credit", "housing", "labor"]
+    },
+    {
+      "id": 11,
+      "name": "CME Group FedWatch",
+      "category": "market_intelligence",
+      "url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html",
+      "feed_url": null,
+      "description": "Real-time Fed funds futures implied probabilities for upcoming FOMC meetings.",
+      "tags": ["fomc", "probabilities", "futures", "rates"]
+    },
+    {
+      "id": 12,
+      "name": "CBOE VIX & Volatility",
+      "category": "market_intelligence",
+      "url": "https://www.cboe.com/tradable_products/vix",
+      "feed_url": "https://www.cboe.com/rss",
+      "description": "VIX index, SKEW, term structure, and options-market volatility intelligence.",
+      "tags": ["vix", "volatility", "options", "fear-gauge"]
+    },
+    {
+      "id": 13,
+      "name": "Bloomberg Markets",
+      "category": "market_intelligence",
+      "url": "https://www.bloomberg.com/markets",
+      "feed_url": "https://feeds.bloomberg.com/markets/news.rss",
+      "description": "Real-time market news, data, and analysis across equities, rates, FX, and commodities.",
+      "tags": ["markets", "equities", "rates", "fx", "commodities"]
+    },
+    {
+      "id": 14,
+      "name": "Financial Times Markets",
+      "category": "market_intelligence",
+      "url": "https://www.ft.com/markets",
+      "feed_url": "https://www.ft.com/markets?format=rss",
+      "description": "Global markets coverage with deep macro context — especially strong on Europe and EM.",
+      "tags": ["markets", "global", "europe", "em", "analysis"]
+    },
+    {
+      "id": 15,
+      "name": "WSJ Markets",
+      "category": "market_intelligence",
+      "url": "https://www.wsj.com/finance",
+      "feed_url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
+      "description": "Wall Street Journal markets desk — earnings, rates, policy, and capital markets.",
+      "tags": ["markets", "earnings", "policy", "capital-markets"]
+    },
+    {
+      "id": 16,
+      "name": "Calculated Risk",
+      "category": "research",
+      "url": "https://calculatedriskblog.com",
+      "feed_url": "https://calculatedriskblog.com/feeds/posts/default",
+      "description": "Bill McBride's data-driven macro blog — the best real-time tracker of housing, employment, and the cycle.",
+      "tags": ["housing", "employment", "cycle", "data-driven"]
+    },
+    {
+      "id": 17,
+      "name": "Hussman Funds Weekly Market Comment",
+      "category": "research",
+      "url": "https://www.hussmanfunds.com/category/market-comment",
+      "feed_url": "https://www.hussmanfunds.com/feed",
+      "description": "John Hussman's weekly deep-dive on valuations, market internals, and cycle positioning.",
+      "tags": ["valuations", "cycle", "internals", "risk"]
+    },
+    {
+      "id": 18,
+      "name": "Macro Hive",
+      "category": "research",
+      "url": "https://macrohive.com",
+      "feed_url": "https://macrohive.com/feed",
+      "description": "Ex-sellside macro strategists on G10 rates, FX, and global macro regime views.",
+      "tags": ["macro", "rates", "fx", "strategy", "regime"]
+    },
+    {
+      "id": 19,
+      "name": "Econbrowser",
+      "category": "research",
+      "url": "https://econbrowser.com",
+      "feed_url": "https://econbrowser.com/feed",
+      "description": "Menzie Chinn and James Hamilton — academic-grade analysis of US macro data and forecasting.",
+      "tags": ["academic", "forecasting", "macro", "data"]
+    },
+    {
+      "id": 20,
+      "name": "NBER Working Papers",
+      "category": "research",
+      "url": "https://www.nber.org/papers",
+      "feed_url": "https://www.nber.org/rss/new_working_papers.xml",
+      "description": "National Bureau of Economic Research — pre-publication macro, finance, and labor research.",
+      "tags": ["academic", "research", "macro", "finance", "labor"]
+    },
+    {
+      "id": 21,
+      "name": "Earnings Whispers",
+      "category": "earnings",
+      "url": "https://www.earningswhispers.com",
+      "feed_url": "https://www.earningswhispers.com/rss.aspx",
+      "description": "Earnings calendar, whisper numbers, and EPS surprise tracker — essential for earnings season.",
+      "tags": ["earnings", "eps", "calendar", "surprise"]
+    },
+    {
+      "id": 22,
+      "name": "SEC EDGAR Filings",
+      "category": "earnings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar",
+      "feed_url": "https://efts.sec.gov/LATEST/search-index?q=%22&dateRange=custom&startdt={start}&enddt={end}&forms=8-K,10-K,10-Q",
+      "description": "Primary source for 10-K/10-Q/8-K filings, proxy statements, and insider transactions.",
+      "tags": ["filings", "earnings", "insider", "sec", "primary-source"]
+    },
+    {
+      "id": 23,
+      "name": "Council on Foreign Relations",
+      "category": "geopolitical",
+      "url": "https://www.cfr.org",
+      "feed_url": "https://www.cfr.org/rss/cfr_all.xml",
+      "description": "Expert analysis on geopolitics, trade policy, and foreign affairs with market implications.",
+      "tags": ["geopolitical", "trade", "policy", "foreign-affairs"]
+    },
+    {
+      "id": 24,
+      "name": "Peterson Institute for International Economics",
+      "category": "geopolitical",
+      "url": "https://www.piie.com",
+      "feed_url": "https://www.piie.com/rss.xml",
+      "description": "Best-in-class research on trade policy, tariffs, currency wars, and international finance.",
+      "tags": ["trade", "tariffs", "currency", "international", "policy"]
+    },
+    {
+      "id": 25,
+      "name": "Macro Musings Podcast",
+      "category": "podcast",
+      "url": "https://www.macromusings.com",
+      "feed_url": "https://macromusings.libsyn.com/rss",
+      "description": "David Beckworth interviews top macro economists and policymakers — deep monetary policy content.",
+      "tags": ["podcast", "monetary-policy", "academic", "interviews"]
+    }
+  ],
+  "categories": {
+    "economic_data": "Official government and central bank data releases",
+    "calendar": "Event and release calendars with consensus estimates",
+    "central_bank": "Central bank communications and policy research",
+    "market_intelligence": "Real-time market data and analysis",
+    "research": "Independent macro and financial research",
+    "earnings": "Corporate earnings and filings",
+    "geopolitical": "Policy, trade, and geopolitical analysis",
+    "podcast": "Audio content from economists and strategists"
+  }
+}
